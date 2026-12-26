@@ -16,7 +16,7 @@ namespace MimeResourceCompiler;
 /// <list type="number">
 /// <item>
 /// Apache (http://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types) 
-/// [Change log at: https://svn.apache.org/viewvc/httpd/httpd/trunk/docs/conf/mime.types?view=log].
+/// [Change log at: https://svn.apache.org/viewvc/httpd/httpd/trunk/docs/conf/mime.types?view=log or https://github.com/apache/httpd/commits/trunk/docs/conf/mime.types].
 /// The program loads the current version of this file from the internet each time it runs and enriches these data with the
 /// entries from
 /// </item>
